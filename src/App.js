@@ -4,11 +4,11 @@ import Navbar from "./components/Navbar";
 import FloatingLines from "./components/FloatingLines";
 import "./App.css";
 import EventHighlights from "./components/EventHighlights";
-import Achievements from "./components/Achievements";
 import OurEvents from "./components/OurEvents";
 import Guidelines from "./components/Guidelines";
 import OurGallery from "./components/OurGallery";
 import Footer from "./components/Footer";
+import AchievementCarousel from "./components/AchievementCarousel";
 
 function App(){
   return (
@@ -32,7 +32,7 @@ function App(){
         <HeroSection/>
         <About/>
         <EventHighlights/>
-        <Achievements/>
+        <AchievementCarousel />
         <OurEvents/>
         <Guidelines/>
         <OurGallery/>
