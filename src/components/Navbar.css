@@ -1,0 +1,86 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 40px;
+background:transparent;
+position: sticky;
+
+}
+
+/* LEFT SIDE */
+
+.nav-left{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.psna{
+height:60px;
+background:white;
+padding:5px;
+border-radius:6px;
+}
+
+.meraki{
+height:70px;
+}
+
+/* MENU */
+
+.nav-menu{
+display:flex;
+list-style:none;
+gap:25px;
+align-items:center;
+margin:0;
+padding:0;
+}
+
+/* PILL BUTTON */
+
+.pill{
+position:relative;
+padding:12px 24px;
+border-radius:30px;
+overflow:hidden;
+cursor:pointer;
+text-decoration:none;
+color:white;
+font-weight:500;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* OVAL HOVER BACKGROUND */
+
+.circle{
+position:absolute;
+left:50%;
+top:50%;
+
+width:100%;
+height:100%;
+
+background:white;
+border-radius:30px;
+
+transform:translate(-50%,-50%) scale(0);
+z-index:0;
+}
+
+/* TEXT */
+
+.label{
+position:relative;
+z-index:2;
+transition:0.3s;
+}
+
+/* HOVER COLOR */
+
+.pill:hover .label{
+color:#274b78;
+}

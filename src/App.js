@@ -1,25 +1,47 @@
-import logo from './logo.svg';
-import './App.css';
+import About from "./components/About";
+import HeroSection from "./components/HeroSection";
+import Navbar from "./components/Navbar";
+import FloatingLines from "./components/FloatingLines";
+import "./App.css";
+import EventHighlights from "./components/EventHighlights";
+import Achievements from "./components/Achievements";
+import OurEvents from "./components/OurEvents";
+import Guidelines from "./components/Guidelines";
+import OurGallery from "./components/OurGallery";
+import Footer from "./components/Footer";
 
-function App() {
+function App(){
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+
+    <div className="app-container">
+
+      {/* Background Waves */}
+      <FloatingLines
+        enabledWaves={["top","middle","bottom"]}
+        lineCount={5}
+        lineDistance={5}
+        bendRadius={5}
+        bendStrength={-0.5}
+        interactive={true}
+        parallax={true}
+      />
+
+      {/* Website Content */}
+      <div className="content">
+        <Navbar/>
+        <HeroSection/>
+        <About/>
+        <EventHighlights/>
+        <Achievements/>
+        <OurEvents/>
+        <Guidelines/>
+        <OurGallery/>
+        <Footer/>
+      </div>
+
     </div>
-  );
+
+  )
 }
 
 export default App;

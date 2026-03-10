@@ -1,0 +1,95 @@
+.hero{
+height:100vh;
+background:transparent;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+/* CONTENT */
+
+.hero-content{
+z-index:5;
+}
+
+.college{
+font-weight:400;
+font-size:26px;
+margin-bottom:20px;
+}
+
+.title{
+font-size:80px;
+font-weight:800;
+letter-spacing:3px;
+margin-bottom:20px;
+}
+
+.dept{
+font-size:30px;
+font-weight:400;
+}
+
+.ai{
+font-size:40px;
+margin-bottom:50px;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+display:flex;
+gap:30px;
+justify-content:center;
+}
+
+.time-box{
+background:#001f10;
+padding:10px 45px;
+border-radius:30px;
+border:1px solid #bcc3bf;
+box-shadow:0 0 20px rgba(244, 244, 244, 0.2);
+}
+
+.time-box h2{
+font-size:40px;
+margin-bottom:5px;
+}
+
+.time-box p{
+font-size:18px;
+}
+
+/* BACKGROUND CIRCLES */
+
+.circle{
+position:absolute;
+background:#3568b6;
+border-radius:50%;
+opacity:0.9;
+}
+
+.big{
+width:650px;
+height:650px;
+left:-150px;
+top:200px;
+}
+
+.small{
+width:120px;
+height:120px;
+right:200px;
+top:250px;
+}
+
+.tiny{
+width:20px;
+height:20px;
+right:420px;
+bottom:150px;
+}

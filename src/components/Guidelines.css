@@ -1,0 +1,116 @@
+.guidelines-section{
+width:100%;
+padding:120px 20px;
+background:transparent;
+display:flex;
+justify-content:center;
+}
+
+.guidelines-container{
+width:100%;
+max-width:1200px;
+margin:0 auto;
+text-align:center;
+}
+
+/* TITLE */
+
+.guidelines-title{
+font-size:42px;
+font-weight:700;
+color:white;
+margin-bottom:10px;
+}
+
+.guidelines-subtitle{
+color:#4a8cff;
+margin-bottom:70px;
+font-size:18px;
+}
+
+/* GRID */
+
+.guidelines-grid{
+width:100%;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-bottom:60px;
+}
+
+/* CARD */
+
+.guide-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border-radius:14px;
+padding:28px;
+text-align:left;
+transition:0.3s;
+color:white;
+max-width:360px;
+margin:auto;
+}
+
+.guide-card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.guide-icon{
+color:#4a8cff;
+margin-bottom:12px;
+}
+
+.guide-card h4{
+font-size:18px;
+margin-bottom:8px;
+}
+
+.guide-card p{
+font-size:14px;
+color:#cfcfcf;
+line-height:1.6;
+}
+
+/* INFO CARDS */
+
+.info-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border-radius:14px;
+padding:30px;
+margin:25px auto;
+max-width:700px;
+text-align:left;
+color:white;
+}
+
+.info-title{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:10px;
+}
+
+.info-icon{
+color:#4a8cff;
+}
+
+.closing-text{
+margin-top:30px;
+color:#4a8cff;
+font-size:16px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.guidelines-grid{
+grid-template-columns:1fr;
+}
+
+}

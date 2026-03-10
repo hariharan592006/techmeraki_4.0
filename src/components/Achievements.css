@@ -1,0 +1,98 @@
+.achievements-section{
+    width:100%;
+    padding:120px 0;
+    background:transparent;
+    display:flex;
+    justify-content:center;
+}
+
+.achievements-wrapper{
+    width:100%;
+    max-width:1300px;
+    text-align:center;
+}
+
+.achievements-title{
+    font-size:40px;
+    font-weight:700;
+    color:white;
+    margin-bottom:60px;
+}
+
+/* carousel */
+
+.carousel{
+    position:relative;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.carousel-image{
+    width:100%;
+    max-height:500px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* arrows */
+
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,0.6);
+    border:none;
+    color:white;
+    padding:12px;
+    cursor:pointer;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+.arrow:hover{
+    background:rgba(0,0,0,0.8);
+}
+
+.left{
+    left:20px;
+}
+
+.right{
+    right:20px;
+}
+
+/* dots */
+
+.dots{
+    margin-top:20px;
+}
+
+.dot{
+    height:10px;
+    width:10px;
+    margin:0 6px;
+    background:#bbb;
+    border-radius:50%;
+    display:inline-block;
+    cursor:pointer;
+}
+
+.dot.active{
+    background:white;
+}
+
+/* responsive */
+
+@media(max-width:900px){
+
+.carousel-image{
+    max-height:320px;
+}
+
+.achievements-title{
+    font-size:32px;
+}
+
+}
